@@ -64,8 +64,6 @@ Some original datasets exceed GitHub's browser-upload size limit and are therefo
 
 Links to the original data sources are provided above.
 
-The notebooks include instructions for loading the datasets into Google Colab.
-
 # Video Demonstrations
 
 ### Part 1 — Data Analysis and Machine Learning
@@ -74,7 +72,7 @@ Combined Code Walkthrough and User Journey
 
 This video demonstrates the NYC Airbnb and Household Power Consumption notebooks, including data cleaning, visualizations, clustering, anomaly detection, AutoViML modeling, and how to run the notebooks.
 
-Walkthrough Video: [YouTube link to be added]
+Walkthrough Video: https://youtu.be/btTtx8HvbmM
 
 ### Part 2 — Agentic Exploratory Data Analysis
 
