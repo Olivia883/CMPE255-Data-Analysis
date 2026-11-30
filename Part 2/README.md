@@ -113,12 +113,6 @@ This project was completed without purchasing API credits.
 
 API key is not included in the notebook or GitHub repository.
 
-## Video Demonstration
-
-The video includes a code walkthrough and user journey demonstrating how the AI agent works, selects tools, analyzes the dataset, and generates results.
-
-- **Video Link:** [YouTube Video Link](INSERT_YOUTUBE_LINK_HERE)
-
 ## Conclusion
 
 I created an AI agent using Google Gemini to explore and analyze the Iris dataset.
