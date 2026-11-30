@@ -80,7 +80,7 @@ Combined Code Walkthrough and User Journey
 
 This video demonstrates the agentic EDA tool, its setup, code, data analysis process, results, and user journey.
 
-Walkthrough Video: [YouTube link to be added]
+Walkthrough Video: https://youtu.be/8P_TTbZBXz4
 
 # Conclusion
 
